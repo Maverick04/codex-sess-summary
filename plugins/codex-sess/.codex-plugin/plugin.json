@@ -1,0 +1,36 @@
+{
+  "name": "codex-sess",
+  "version": "0.1.3",
+  "description": "Session indexing, recall, and short manual summaries for Codex via hooks and a compact `sess` skill.",
+  "author": {
+    "name": "Maverick04"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "session",
+    "summary",
+    "history",
+    "resume"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Sess",
+    "shortDescription": "Index sessions automatically and recall them fast",
+    "longDescription": "Codex Sess keeps a local session index up to date from hooks, preserves a short manual summary when you call `$sess`, and helps Codex recall or resume previous sessions when you ask about earlier work.",
+    "developerName": "Maverick04",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "$sess",
+      "What did we already do in previous Codex sessions?",
+      "$sess continue the last session about hooks"
+    ],
+    "brandColor": "#2563EB",
+    "screenshots": []
+  }
+}

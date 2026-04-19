@@ -1,0 +1,20 @@
+{
+  "name": "local-workspace",
+  "interface": {
+    "displayName": "Local Workspace"
+  },
+  "plugins": [
+    {
+      "name": "codex-sess",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-sess"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
